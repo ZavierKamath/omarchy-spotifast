@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "zav.spotifast",
+  "name": "Spotifast",
+  "version": "1.0.0",
+  "author": "zav",
+  "description": "Control Spotifast from the bar without switching other media players.",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Spotifast",
+    "description": "Album art, playback controls and Spotifast volume",
+    "category": "Media",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
